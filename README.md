@@ -1,8 +1,8 @@
 # Xin chào, tớ là Minh (明)
 
-> 🇻🇳 Tớ là Backend Engineer, thích tiếng Trung.  
-> 🇬🇧 Hi, I'm Minh, a Backend Engineer interested in the Chinese language.  
-> 🇨🇳 你好，我是何悌明，一名后端工程师，喜欢中文。
+> 🇻🇳 Tớ là Backend Engineer.  
+> 🇨🇳 你好，我是何悌明，一名后端工程师。  
+> 🇬🇧 Hi, I'm Minh Ha, a Backend Engineer.
 
 - **Tech:** Working with `PHP` | Tinkering with `Go` & `C/C++`
 - **Environment:** `Arch Linux` (PC) • `CachyOS` (Laptop) | `Niri` & `Noctalia`
